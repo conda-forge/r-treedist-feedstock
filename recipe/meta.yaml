@@ -3,7 +3,7 @@
 
 package:
   name: r-treedist
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6762f7eb9e1e6d697f1635155a66fd3bbc7e2baad5c193cc80703568a26f25da
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
